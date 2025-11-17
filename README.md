@@ -118,8 +118,8 @@ You will find:
     │   ├── labels_chloroplast/
     │   └── labels_vacuole/
     ├── Tharassiossira_pseudonana/
-    |   ├── inputs/
-    |   └── label_chloroplast-mitochondria/
+    │ 	├── inputs/
+    │   └── label_chloroplast-mitochondria/
     └── pretrained_model/
         ├──best_model_chloroplast_fullcellpt18_Vnet.pth
         ├── best_model_chloroplast_fullcell_pt1_SwinVnet.pth
